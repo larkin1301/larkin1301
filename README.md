@@ -1,6 +1,6 @@
 # Junior Software Engineer | Python | Backend / Full-Stack | Applied AI
 
-I am Currently studying an MSc in Computer Science and Software Engineering, have a BSc in Computer Science and Artificial Intelligence.
+I am currently studying an MSc in Computer Science and Software Engineering, have a BSc in Computer Science and Artificial Intelligence.
 
 I'm particularly interested in backend and full-stack development, with an academic background in AI that I aim to apply to real-world software problems.
 
