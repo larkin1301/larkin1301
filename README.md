@@ -1,0 +1,53 @@
+# Junior Software Engineer | Python | Backend / Full-Stack | Applied AI
+
+I have a BSc in Artificial Intelligence and am developing a portfolio focused on practical software engineering, Python development and building useful applications.
+
+I'm particularly interested in backend and full-stack development, with an academic background in AI that I aim to apply to real-world software problems.
+
+## About Me
+
+- BSc in Artificial Intelligence.
+- Developing practical software engineering projects.
+- Interested in backend and full-stack application development.
+- Particularly interested in Python and applied AI.
+- Currently preparing for remote junior software engineering opportunities.
+
+## Current Focus
+
+- Python software development
+- Backend development and REST APIs
+- Database-driven applications
+- Full-stack development
+- Software testing and reliability
+- Application deployment and maintenance
+- Practical AI/ML integration
+
+## Current Project
+
+### Personal Deadline Countdown & Reminder App
+
+Building a personal application designed to manage important deadlines and proactively deliver daily countdown notifications.
+
+The project focuses on practical application development, reliable scheduling, persistent data management and automated testing.
+
+**Status:** In development.
+
+## Engineering Principles
+
+I aim to build software that is:
+
+- Maintainable and understandable.
+- Properly tested.
+- Reliably deployable.
+- Clearly documented.
+- Designed around genuine requirements rather than unnecessary complexity.
+
+## Academic Background
+
+**BSc Artificial Intelligence**
+
+My academic background provides a foundation in AI and machine learning, which I intend to complement with practical software engineering experience.
+
+## Career Objective
+
+Currently working towards remote junior software engineering opportunities, with a particular interest in Python development, backend engineering, full-stack applications and applied AI.
