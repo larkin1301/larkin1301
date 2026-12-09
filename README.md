@@ -33,6 +33,14 @@ The project focuses on practical application development, reliable scheduling, p
 
 **Status:** In development.
 
+## Technical Skills
+
+- **Programming:** Python (primary language); HTML, CSS and JavaScript (previous web development experience).
+- **Systems Administration:** Linux server administration, web server configuration, database setup and management, and Windows technical administration.
+- **Networking & Infrastructure:** Network configuration and troubleshooting, VPN deployment and management using SoftEther and OpenVPN, and Samba-based file sharing.
+- **Development & Deployment Tools:** Docker (previous hands-on experience).
+- **System Integration:** Experience developing middleware to integrate two APIs, an end device and a Power BI platform.
+
 ## Engineering Principles
 
 I aim to build software that is:
