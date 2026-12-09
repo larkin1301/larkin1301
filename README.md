@@ -45,9 +45,13 @@ I aim to build software that is:
 
 ## Academic Background
 
+**MSc Computer Science and Software Engineering (In progress)**
+
+Currently pursuing an MSc in Computer Science and Software Engineering, building on my undergraduate background and further developing my knowledge of computer science and professional software development.
+
 **BSc Artificial Intelligence**
 
-My academic background provides a foundation in AI and machine learning, which I intend to complement with practical software engineering experience.
+Provides an academic foundation in artificial intelligence and machine learning, which I aim to complement with practical software engineering experience.
 
 ## Career Objective
 
