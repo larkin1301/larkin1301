@@ -1,12 +1,13 @@
 # Junior Software Engineer | Python | Backend / Full-Stack | Applied AI
 
-I have a BSc in Artificial Intelligence and am developing a portfolio focused on practical software engineering, Python development and building useful applications.
+I am Currently studying an MSc in Computer Science and Software Engineering, have a BSc in Computer Science and Artificial Intelligence.
 
 I'm particularly interested in backend and full-stack development, with an academic background in AI that I aim to apply to real-world software problems.
 
 ## About Me
 
-- BSc in Artificial Intelligence.
+- Studying MSc Computer Science and Software Engineering (Oct 2027)
+- BSc in Computer Science and Artificial Intelligence.
 - Developing practical software engineering projects.
 - Interested in backend and full-stack application development.
 - Particularly interested in Python and applied AI.
