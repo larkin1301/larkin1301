@@ -1,4 +1,4 @@
-# Junior Software Engineer | Python | Backend / Full-Stack | Applied AI
+# Software Engineer | Python | Backend / Full-Stack | Applied AI
 
 I am studying an MSc in Computer Science and Software Engineering and hold a BSc in Computer Science and Artificial Intelligence. Python is my primary programming language, and I am focused on developing practical software engineering skills, particularly in backend development and full-stack applications. My academic background in AI also informs my interest in applying machine learning to real-world software problems.
 
