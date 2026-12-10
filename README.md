@@ -19,11 +19,9 @@ I am studying an MSc in Computer Science and Software Engineering and hold a BSc
 
 ## Current Project
 
-### CNN LSTM Image Captioning Modernisation
+Flickr8k Image Captioning (CNN & LSTM)
 
-An application listed on my CV which I am renewing to be featured here and on my portfolio.
-
-Currently in development, and expected to be completed by 21/12/26
+Refactoring and modernising a deep learning image-captioning project using CNNs and LSTMs. Focused on improving code quality, testing, reproducibility and documentation while retaining the original model architecture and core approach.
 
 **Status:** In development.
 
