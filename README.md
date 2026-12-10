@@ -19,11 +19,11 @@ I am studying an MSc in Computer Science and Software Engineering and hold a BSc
 
 ## Current Project
 
-### Personal Deadline Countdown & Reminder App
+### CNN LSTM Image Captioning Modernisation
 
-A personal application for managing deadlines and receiving scheduled countdown notifications.
+An application listed on my CV which I am renewing to be featured here and on my portfolio.
 
-Currently in development, with a focus on reliable scheduling, persistent data storage and maintainable application design.
+Currently in development, and expected to be completed by 21/12/26
 
 **Status:** In development.
 
